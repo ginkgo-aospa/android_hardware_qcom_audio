@@ -231,7 +231,7 @@ vendor.audio.use.sw.ape.decoder=true
 
 #enable hw aac encoder by default
 PRODUCT_PROPERTY_OVERRIDES += \
-vendor.audio.hw.aac.encoder=true
+vendor.audio.hw.aac.encoder?=true
 
 #Set AudioFlinger client heap size
 PRODUCT_PROPERTY_OVERRIDES += \
